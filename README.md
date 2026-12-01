@@ -1,3 +1,9 @@
+# GenAI Acknowledgement:
+# I acknowledge the use of OpenAI ChatGPT
+# (https://chatgpt.com/) to review my code
+# and provide feedback on potential improvements.
+# The application code was written by me
+
 # Personal Expense & Budget Tracker
 
 A personal finance desktop application built with Python standard libraries: **Tkinter (ttk)**, **SQLite (`sqlite3`)**, and **unittest**.
