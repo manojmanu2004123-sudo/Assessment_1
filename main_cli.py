@@ -1,3 +1,9 @@
+# GenAI Acknowledgement:
+# I acknowledge the use of OpenAI ChatGPT
+# (https://chatgpt.com/) to review my code
+# and provide feedback on potential improvements.
+# The application code was written by me.
+
 """Personal Expense & Budget Tracker - CLI Interface.
 Menu-driven command line interface adhering to intermediate Python standards.
 All financial logic is delegated directly to the shared service layer.

@@ -1,3 +1,9 @@
+# GenAI Acknowledgement:
+# I acknowledge the use of OpenAI ChatGPT
+# (https://chatgpt.com/) to review my code
+# and provide feedback on potential improvements.
+# The application code was written by me.
+
 """Personal Expense & Budget Tracker - Tkinter GUI.
 Intermediate Python standard library desktop interface.
 Uses ttk widgets and calls shared core service functions.

@@ -1,3 +1,9 @@
+# GenAI Acknowledgement:
+# I acknowledge the use of OpenAI ChatGPT
+# (https://chatgpt.com/) to review my code
+# and provide feedback on potential improvements.
+# The application code was written by me.
+
 """Comprehensive Unit Test Suite for Personal Expense & Budget Tracker.
 Uses Python's standard unittest library.
 Tests all functional requirements, financial calculations, and boundary conditions.
